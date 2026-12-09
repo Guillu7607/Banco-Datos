@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://fkpi4o5rcb04"]
+
+[ext_resource type="Script" uid="uid://bawotcne6sjdq" path="res://camera_2d.gd" id="1_0d2wr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jrwgt"]
+size = Vector2(186.33307, 15.78064)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_6u4tv"]
+a = Vector2(113.15582, -57.666016)
+b = Vector2(-9.726501, 15.569061)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jrwgt"]
+friction = 0.09
+bounce = 0.7
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0d2wr"]
+
+[node name="Node2D" type="Node2D" unique_id=1957304404]
+
+[node name="Rampa" type="StaticBody2D" parent="." unique_id=1340254741]
+position = Vector2(159, 344)
+rotation = 0.25
+
+[node name="Forma" type="CollisionShape2D" parent="Rampa" unique_id=824261632]
+shape = SubResource("RectangleShape2D_jrwgt")
+
+[node name="Dibujo" type="Polygon2D" parent="Rampa" unique_id=1952031269]
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-94, -7.5, 94, -7.5, 94, 7.5, -94, 7.5)
+
+[node name="Camera2D" type="Camera2D" parent="Rampa" unique_id=2077352405 node_paths=PackedStringArray("target")]
+position_smoothing_enabled = true
+script = ExtResource("1_0d2wr")
+target = NodePath("../../CajaRampa")
+
+[node name="Rampa2" type="StaticBody2D" parent="." unique_id=1624823832]
+position = Vector2(196.99997, 711)
+rotation = 0.5
+
+[node name="Forma" type="CollisionShape2D" parent="Rampa2" unique_id=458261744]
+visible = false
+position = Vector2(111.11005, -250.2944)
+shape = SubResource("RectangleShape2D_jrwgt")
+
+[node name="Dibujo" type="Polygon2D" parent="Rampa2" unique_id=1811437867]
+position = Vector2(105.88053, -251.65933)
+scale = Vector2(0.9457034, 1)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-94, -7.5, 94, -7.5, 224.67249, -81.38077, 94, 7.5, -94, 7.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Rampa2" unique_id=2107255905]
+visible = false
+position = Vector2(205.54407, -272.55118)
+shape = SubResource("SegmentShape2D_6u4tv")
+
+[node name="Rampa3" type="StaticBody2D" parent="." unique_id=1074310996]
+position = Vector2(751.00006, 655)
+rotation = 0.75
+
+[node name="Forma" type="CollisionShape2D" parent="Rampa3" unique_id=665766515]
+position = Vector2(19.943829, -63.680737)
+rotation = -1.6283922
+shape = SubResource("RectangleShape2D_jrwgt")
+
+[node name="Dibujo" type="Polygon2D" parent="Rampa3" unique_id=378976422]
+position = Vector2(19.893797, -62.26741)
+rotation = 1.5132004
+scale = Vector2(0.9847055, 0.94480187)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-94, -7.5, 94, -7.5, 94, 7.5, -94, 7.5)
+
+[node name="CajaRampa" type="RigidBody2D" parent="." unique_id=1692268224]
+position = Vector2(99, 220)
+physics_material_override = SubResource("PhysicsMaterial_jrwgt")
+
+[node name="Forma" type="CollisionShape2D" parent="CajaRampa" unique_id=20714751]
+position = Vector2(-7, 7)
+shape = SubResource("CircleShape2D_0d2wr")
+
+[node name="Dibujo" type="Polygon2D" parent="CajaRampa" unique_id=1257250261]
+color = Color(0.96, 0.7, 0.33, 1)
+polygon = PackedVector2Array(-15, 2, -1, 1, 1, 10, -8, 17)
+
+[node name="Rampa4" type="StaticBody2D" parent="." unique_id=518134600]
+position = Vector2(562, 793.0001)
+rotation = 1.5
+
+[node name="Forma" type="CollisionShape2D" parent="Rampa4" unique_id=935690565]
+visible = false
+position = Vector2(19.943829, -63.680737)
+rotation = -1.6283922
+shape = SubResource("RectangleShape2D_jrwgt")
+
+[node name="Dibujo" type="Polygon2D" parent="Rampa4" unique_id=1448906311]
+position = Vector2(19.893797, -62.26741)
+rotation = 1.5132004
+scale = Vector2(0.9847055, 0.94480187)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-94, -7.5, 94, -7.5, 94, 7.5, -94, 7.5)
+
+[node name="Rampa5" type="StaticBody2D" parent="." unique_id=1046101172]
+position = Vector2(41, 1421)
+rotation = 0.75
+
+[node name="Forma" type="CollisionShape2D" parent="Rampa5" unique_id=510279893]
+position = Vector2(19.943829, -63.680737)
+rotation = -1.6283922
+shape = SubResource("RectangleShape2D_jrwgt")
+
+[node name="Dibujo" type="Polygon2D" parent="Rampa5" unique_id=666752986]
+position = Vector2(19.893797, -62.26741)
+rotation = 1.5132004
+scale = Vector2(0.9847055, 0.94480187)
+color = Color(0.36, 0.49, 0.61, 1)
+polygon = PackedVector2Array(-94, -7.5, 94, -7.5, 94, 7.5, -94, 7.5)

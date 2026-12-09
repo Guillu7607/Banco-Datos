@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="UT3.3 - Banco de física"
-run/main_scene="res://banco.tscn"
+run/main_scene="uid://fkpi4o5rcb04"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [display]
